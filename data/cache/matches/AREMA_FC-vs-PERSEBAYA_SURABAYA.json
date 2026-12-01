@@ -33,8 +33,8 @@
   {
    "side": "away",
    "player": "TONI FIRMANSYAH",
-   "minute": "26",
-   "minute_num": 26,
+   "minute": "25",
+   "minute_num": 25,
    "card": "yellow",
    "source": "timeline",
    "team": "PERSEBAYA SURABAYA"
@@ -60,8 +60,8 @@
   {
    "side": "away",
    "player": "GLEDSON PAIXAO DA SILVA",
-   "minute": "74",
-   "minute_num": 74,
+   "minute": "73",
+   "minute_num": 73,
    "card": "yellow",
    "source": "timeline",
    "team": "PERSEBAYA SURABAYA"
@@ -78,8 +78,8 @@
   {
    "side": "home",
    "player": "MAURO NILS ZIJLSTRA",
-   "minute": "90",
-   "minute_num": 90,
+   "minute": "89",
+   "minute_num": 89,
    "card": "yellow",
    "source": "timeline",
    "team": "AREMA FC"
@@ -87,8 +87,8 @@
   {
    "side": "home",
    "player": "WALISSON MOREIRA FARIAS MAIA",
-   "minute": "97",
-   "minute_num": 97,
+   "minute": "96",
+   "minute_num": 96,
    "card": "yellow",
    "source": "timeline",
    "team": "AREMA FC"
@@ -714,10 +714,10 @@
   "away": {
    "possession_pct": 59,
    "shots_on_target": 3,
-   "shots_total": 19,
-   "shot_accuracy_pct": 16,
-   "passes_completed": 387,
-   "passes_failed": 72,
+   "shots_total": 18,
+   "shot_accuracy_pct": 17,
+   "passes_completed": 389,
+   "passes_failed": 75,
    "corners": 9,
    "tackles_won": 11,
    "offsides": 0,
@@ -727,5 +727,5 @@
   }
  },
  "match_id": "AREMA_FC-vs-PERSEBAYA_SURABAYA",
- "scraped_at": "2026-11-30T05:34:01+07:00"
+ "scraped_at": "2026-12-01T13:33:45+07:00"
 }
