@@ -1,7 +1,5 @@
 match_id,matchweek,match_date,check,detail
-BORNEO_FC_SAMARINDA-vs-BALI_UNITED_FC,3.0,2026-09-20,cards_vs_team_stats,sumber=timeline
-PERSEBAYA_SURABAYA-vs-MADURA_UNITED_FC,7.0,2026-10-26,cards_vs_team_stats,sumber=timeline
-BALI_UNITED_FC-vs-PERSIK_KEDIRI,9.0,2026-11-08,cards_vs_team_stats,sumber=timeline
-PERSIB_BANDUNG-vs-BALI_UNITED_FC,10.0,2026-11-22,cards_vs_team_stats,sumber=timeline
-,,,player_goals_vs_official,GUSTAVO ALMEIDA DOS SANTOS (JAVA UNITED FC): 4 dari data laga vs 3 resmi
-,,,player_goals_vs_official,LUKAS PIVETTA BRAMBILLA (JAVA UNITED FC): 3 dari data laga vs 2 resmi
+BORNEO_FC_SAMARINDA-vs-BALI_UNITED_FC,3,2026-09-20,cards_vs_team_stats,sumber=timeline
+PERSEBAYA_SURABAYA-vs-MADURA_UNITED_FC,7,2026-10-26,cards_vs_team_stats,sumber=timeline
+BALI_UNITED_FC-vs-PERSIK_KEDIRI,9,2026-11-08,cards_vs_team_stats,sumber=timeline
+PERSIB_BANDUNG-vs-BALI_UNITED_FC,10,2026-11-22,cards_vs_team_stats,sumber=timeline
