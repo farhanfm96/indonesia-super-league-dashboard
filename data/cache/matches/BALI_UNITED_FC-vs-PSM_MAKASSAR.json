@@ -39,71 +39,62 @@
  ],
  "cards": [
   {
-   "side": "home",
-   "player": "TIM CHARLES PIETER RECEVEUR",
-   "minute": "30",
-   "minute_num": 30,
-   "card": "yellow",
-   "source": "timeline",
-   "team": "BALI UNITED FC"
-  },
-  {
-   "side": "away",
-   "player": "ACHMAT FAHRUL ADITIA",
-   "minute": "37",
-   "minute_num": 37,
-   "card": "yellow",
-   "source": "timeline",
-   "team": "PSM MAKASSAR"
-  },
-  {
-   "side": "away",
-   "player": "ALOISIO SOARES NETO",
-   "minute": "64",
-   "minute_num": 64,
-   "card": "red",
-   "source": "timeline",
-   "team": "PSM MAKASSAR"
-  },
-  {
-   "side": "away",
-   "player": "ALOISIO SOARES NETO",
-   "minute": "66",
-   "minute_num": 66,
-   "card": "yellow",
-   "source": "timeline",
-   "team": "PSM MAKASSAR"
-  },
-  {
-   "side": "home",
    "player": "JAY JOSHUA HERDMAN",
    "minute": "79",
    "minute_num": 79,
    "card": "yellow",
-   "source": "timeline",
-   "team": "BALI UNITED FC"
+   "source": "header",
+   "team": "BALI UNITED FC",
+   "side": "home"
   },
   {
-   "side": "away",
+   "player": "REMCO BALK",
+   "minute": "90+3",
+   "minute_num": 93,
+   "card": "yellow",
+   "source": "header",
+   "team": "BALI UNITED FC",
+   "side": "home"
+  },
+  {
+   "player": "TIM CHARLES PIETER RECEVEUR",
+   "minute": "30",
+   "minute_num": 30,
+   "card": "yellow",
+   "source": "header",
+   "team": "BALI UNITED FC",
+   "side": "home"
+  },
+  {
+   "player": "ACHMAT FAHRUL ADITIA",
+   "minute": "37",
+   "minute_num": 37,
+   "card": "yellow",
+   "source": "header",
+   "team": "PSM MAKASSAR",
+   "side": "away"
+  },
+  {
+   "player": "ALOISIO SOARES NETO",
+   "minute": "63",
+   "minute_num": 63,
+   "card": "yellow",
+   "source": "header",
+   "team": "PSM MAKASSAR",
+   "side": "away"
+  },
+  {
    "player": "LUKA BULATOVIC",
    "minute": "83",
    "minute_num": 83,
    "card": "yellow",
-   "source": "timeline",
-   "team": "PSM MAKASSAR"
-  },
-  {
-   "side": "home",
-   "player": "REMCO BALK",
-   "minute": "93",
-   "minute_num": 93,
-   "card": "yellow",
-   "source": "timeline",
-   "team": "BALI UNITED FC"
+   "source": "header",
+   "team": "PSM MAKASSAR",
+   "side": "away"
   }
  ],
- "cards_source": "timeline",
- "cards_consistent": false,
+ "cards_source": "header",
+ "cards_consistent": true,
  "appearances": [
   {
    "player": "MIKE HAUPTMEIJER",
@@ -709,5 +700,5 @@
   }
  },
  "match_id": "BALI_UNITED_FC-vs-PSM_MAKASSAR",
- "scraped_at": "2026-12-05T06:02:56+07:00"
+ "scraped_at": "2026-12-06T05:38:49+07:00"
 }

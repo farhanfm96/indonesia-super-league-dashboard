@@ -39,71 +39,62 @@
  ],
  "cards": [
   {
-   "side": "away",
-   "player": "PEDRO FILIPE TINOCO MONTEIRO",
-   "minute": "11",
-   "minute_num": 11,
-   "card": "yellow",
-   "source": "timeline",
-   "team": "MADURA UNITED FC"
-  },
-  {
-   "side": "away",
-   "player": "PAULO DOMINGOS GALI DA COSTA FREITAS",
-   "minute": "48",
-   "minute_num": 48,
-   "card": "yellow",
-   "source": "timeline",
-   "team": "MADURA UNITED FC"
-  },
-  {
-   "side": "home",
-   "player": "TAISEI MARUKAWA",
-   "minute": "57",
-   "minute_num": 57,
-   "card": "yellow",
-   "source": "timeline",
-   "team": "DEWA UNITED BANTEN FC"
-  },
-  {
-   "side": "home",
-   "player": "MOH. EDO FEBRIANSAH",
-   "minute": "78",
-   "minute_num": 78,
-   "card": "yellow",
-   "source": "timeline",
-   "team": "DEWA UNITED BANTEN FC"
-  },
-  {
-   "side": "home",
    "player": "ALTALARIQ ERFA AQSAL BALLAH",
    "minute": "87",
    "minute_num": 87,
    "card": "yellow",
-   "source": "timeline",
-   "team": "DEWA UNITED BANTEN FC"
+   "source": "header",
+   "team": "DEWA UNITED BANTEN FC",
+   "side": "home"
   },
   {
-   "side": "away",
-   "player": "MAKE ALDO MAULIDINO",
-   "minute": "93",
-   "minute_num": 93,
+   "player": "MOH. EDO FEBRIANSAH",
+   "minute": "78",
+   "minute_num": 78,
    "card": "yellow",
-   "source": "timeline",
-   "team": "MADURA UNITED FC"
+   "source": "header",
+   "team": "DEWA UNITED BANTEN FC",
+   "side": "home"
   },
   {
-   "side": "away",
+   "player": "TAISEI MARUKAWA",
+   "minute": "57",
+   "minute_num": 57,
+   "card": "yellow",
+   "source": "header",
+   "team": "DEWA UNITED BANTEN FC",
+   "side": "home"
+  },
+  {
    "player": "MAKE ALDO MAULIDINO",
-   "minute": "94",
-   "minute_num": 94,
+   "minute": "90",
+   "minute_num": 90,
    "card": "red",
-   "source": "timeline",
-   "team": "MADURA UNITED FC"
+   "source": "header",
+   "team": "MADURA UNITED FC",
+   "side": "away"
+  },
+  {
+   "player": "PAULO DOMINGOS GALI DA COSTA FREITAS",
+   "minute": "48",
+   "minute_num": 48,
+   "card": "yellow",
+   "source": "header",
+   "team": "MADURA UNITED FC",
+   "side": "away"
+  },
+  {
+   "player": "PEDRO FILIPE TINOCO MONTEIRO",
+   "minute": "11",
+   "minute_num": 11,
+   "card": "yellow",
+   "source": "header",
+   "team": "MADURA UNITED FC",
+   "side": "away"
   }
  ],
- "cards_source": "timeline",
- "cards_consistent": false,
+ "cards_source": "header",
+ "cards_consistent": true,
  "appearances": [
   {
    "player": "SONNY RICARDO MARCIANO STEVENS",
@@ -722,5 +713,5 @@
   }
  },
  "match_id": "DEWA_UNITED_BANTEN_FC-vs-MADURA_UNITED_FC",
- "scraped_at": "2026-12-05T06:02:57+07:00"
+ "scraped_at": "2026-12-06T05:38:50+07:00"
 }

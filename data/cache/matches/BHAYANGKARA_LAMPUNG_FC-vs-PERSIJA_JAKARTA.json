@@ -22,70 +22,70 @@
  "goals": [],
  "cards": [
   {
-   "side": "home",
-   "player": "MUHAMMAD FERARRI",
-   "minute": "47",
-   "minute_num": 47,
-   "card": "yellow",
-   "source": "timeline",
-   "team": "BHAYANGKARA LAMPUNG FC"
-  },
-  {
-   "side": "home",
-   "player": "RYAN KURNIA",
-   "minute": "49",
-   "minute_num": 49,
-   "card": "yellow",
-   "source": "timeline",
-   "team": "BHAYANGKARA LAMPUNG FC"
-  },
-  {
-   "side": "away",
-   "player": "KWON CHANGHOON",
-   "minute": "58",
-   "minute_num": 58,
-   "card": "yellow",
-   "source": "timeline",
-   "team": "PERSIJA JAKARTA"
-  },
-  {
-   "side": "away",
-   "player": "DENIS KOLINGER",
-   "minute": "67",
-   "minute_num": 67,
-   "card": "yellow",
-   "source": "timeline",
-   "team": "PERSIJA JAKARTA"
-  },
-  {
-   "side": "home",
    "player": "M FAHRI",
    "minute": "81",
    "minute_num": 81,
    "card": "yellow",
-   "source": "timeline",
-   "team": "BHAYANGKARA LAMPUNG FC"
+   "source": "header",
+   "team": "BHAYANGKARA LAMPUNG FC",
+   "side": "home"
   },
   {
-   "side": "away",
+   "player": "MILAN RISTOVSKI",
+   "minute": "90+2",
+   "minute_num": 92,
+   "card": "yellow",
+   "source": "header",
+   "team": "BHAYANGKARA LAMPUNG FC",
+   "side": "home"
+  },
+  {
+   "player": "MUHAMMAD FERARRI",
+   "minute": "47",
+   "minute_num": 47,
+   "card": "yellow",
+   "source": "header",
+   "team": "BHAYANGKARA LAMPUNG FC",
+   "side": "home"
+  },
+  {
+   "player": "RYAN KURNIA",
+   "minute": "49",
+   "minute_num": 49,
+   "card": "yellow",
+   "source": "header",
+   "team": "BHAYANGKARA LAMPUNG FC",
+   "side": "home"
+  },
+  {
+   "player": "DENIS KOLINGER",
+   "minute": "67",
+   "minute_num": 67,
+   "card": "yellow",
+   "source": "header",
+   "team": "PERSIJA JAKARTA",
+   "side": "away"
+  },
+  {
+   "player": "KWON CHANGHOON",
+   "minute": "58",
+   "minute_num": 58,
+   "card": "yellow",
+   "source": "header",
+   "team": "PERSIJA JAKARTA",
+   "side": "away"
+  },
+  {
    "player": "PRATAMA ARHAN ALIF RIFAI",
    "minute": "86",
    "minute_num": 86,
    "card": "red",
-   "source": "timeline",
-   "team": "PERSIJA JAKARTA"
-  },
-  {
-   "side": "home",
-   "player": "MILAN RISTOVSKI",
-   "minute": "92",
-   "minute_num": 92,
-   "card": "yellow",
-   "source": "timeline",
-   "team": "BHAYANGKARA LAMPUNG FC"
+   "source": "header",
+   "team": "PERSIJA JAKARTA",
+   "side": "away"
   }
  ],
- "cards_source": "timeline",
+ "cards_source": "header",
  "cards_consistent": true,
  "appearances": [
   {
@@ -708,7 +708,7 @@
    "shots_total": 10,
    "shot_accuracy_pct": 10,
    "passes_completed": 334,
-   "passes_failed": 66,
+   "passes_failed": 67,
    "corners": 5,
    "tackles_won": 15,
    "offsides": 4,
@@ -718,5 +718,5 @@
   }
  },
  "match_id": "BHAYANGKARA_LAMPUNG_FC-vs-PERSIJA_JAKARTA",
- "scraped_at": "2026-12-05T06:02:58+07:00"
+ "scraped_at": "2026-12-06T05:38:51+07:00"
 }
