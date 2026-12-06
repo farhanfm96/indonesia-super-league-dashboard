@@ -11,13 +11,8 @@
  "attendance": 4924,
  "attendance_pct": 27,
  "officials": {
-  "match_commissioner": "BUDI IRIANTO",
-  "referee": "YUDAI YAMAMOTO",
-  "assistant_referee_1": "EKO HARIYADI",
-  "assistant_referee_2": "EDWARDO PRIMA SATYA",
   "var": "ARMYN DWI SURYATHIN",
-  "avar": "ARPES MIAMID",
-  "fourth_official": "GEDION DAPAHERANG"
+  "avar": "ARPES MIAMID"
  },
  "goals": [
   {
@@ -396,149 +391,6 @@
    "minutes_played": 0
   },
   {
-   "player": "MUH. ARDIANSYAH",
-   "shirt_no": 1,
-   "position_group": "GK",
-   "is_starter": true,
-   "is_captain": false,
-   "sub_on_min": null,
-   "sub_off_min": 90,
-   "team": "PSM MAKASSAR",
-   "side": "away",
-   "position": "GK",
-   "minutes_played": 90
-  },
-  {
-   "player": "ALOISIO SOARES NETO",
-   "shirt_no": 2,
-   "position_group": "DEF",
-   "is_starter": true,
-   "is_captain": false,
-   "sub_on_min": null,
-   "sub_off_min": 90,
-   "team": "PSM MAKASSAR",
-   "side": "away",
-   "position": "CB",
-   "minutes_played": 90
-  },
-  {
-   "player": "DUSAN LAGATOR",
-   "shirt_no": 94,
-   "position_group": "DEF",
-   "is_starter": true,
-   "is_captain": false,
-   "sub_on_min": null,
-   "sub_off_min": 90,
-   "team": "PSM MAKASSAR",
-   "side": "away",
-   "position": "CB",
-   "minutes_played": 90
-  },
-  {
-   "player": "NENAD LALIC",
-   "shirt_no": 43,
-   "position_group": "DEF",
-   "is_starter": true,
-   "is_captain": false,
-   "sub_on_min": null,
-   "sub_off_min": 73,
-   "team": "PSM MAKASSAR",
-   "side": "away",
-   "position": "CB",
-   "minutes_played": 73
-  },
-  {
-   "player": "VICTOR LUIZ PRESTES FILHO",
-   "shirt_no": 22,
-   "position_group": "DEF",
-   "is_starter": true,
-   "is_captain": false,
-   "sub_on_min": null,
-   "sub_off_min": 90,
-   "team": "PSM MAKASSAR",
-   "side": "away",
-   "position": "LB",
-   "minutes_played": 90
-  },
-  {
-   "player": "ACHMAT FAHRUL ADITIA",
-   "shirt_no": 29,
-   "position_group": "MID",
-   "is_starter": true,
-   "is_captain": false,
-   "sub_on_min": null,
-   "sub_off_min": 73,
-   "team": "PSM MAKASSAR",
-   "side": "away",
-   "position": "AM",
-   "minutes_played": 73
-  },
-  {
-   "player": "NAVARONE CHESNEY KAI FOOR",
-   "shirt_no": 10,
-   "position_group": "MID",
-   "is_starter": true,
-   "is_captain": false,
-   "sub_on_min": null,
-   "sub_off_min": 90,
-   "team": "PSM MAKASSAR",
-   "side": "away",
-   "position": "AM",
-   "minutes_played": 90
-  },
-  {
-   "player": "RASYID ASSAHID BAKRI",
-   "shirt_no": 17,
-   "position_group": "MID",
-   "is_starter": true,
-   "is_captain": true,
-   "sub_on_min": null,
-   "sub_off_min": 58,
-   "team": "PSM MAKASSAR",
-   "side": "away",
-   "position": "CM",
-   "minutes_played": 58
-  },
-  {
-   "player": "KODAI TANAKA",
-   "shirt_no": 14,
-   "position_group": "FWD",
-   "is_starter": true,
-   "is_captain": false,
-   "sub_on_min": null,
-   "sub_off_min": 90,
-   "team": "PSM MAKASSAR",
-   "side": "away",
-   "position": "CF",
-   "minutes_played": 90
-  },
-  {
-   "player": "LUKA BULATOVIC",
-   "shirt_no": 11,
-   "position_group": "FWD",
-   "is_starter": true,
-   "is_captain": false,
-   "sub_on_min": null,
-   "sub_off_min": 90,
-   "team": "PSM MAKASSAR",
-   "side": "away",
-   "position": "LWF",
-   "minutes_played": 90
-  },
-  {
-   "player": "MUH. RIZKY EKA PRATAMA",
-   "shirt_no": 24,
-   "position_group": "FWD",
-   "is_starter": true,
-   "is_captain": false,
-   "sub_on_min": null,
-   "sub_off_min": 90,
-   "team": "PSM MAKASSAR",
-   "side": "away",
-   "position": "LWF",
-   "minutes_played": 90
-  },
-  {
    "player": "AKBAR TANJUNG",
    "shirt_no": 45,
    "position_group": "SUB",
@@ -700,5 +552,5 @@
   }
  },
  "match_id": "BALI_UNITED_FC-vs-PSM_MAKASSAR",
- "scraped_at": "2026-12-06T05:38:49+07:00"
+ "scraped_at": "2026-12-07T05:42:11+07:00"
 }
