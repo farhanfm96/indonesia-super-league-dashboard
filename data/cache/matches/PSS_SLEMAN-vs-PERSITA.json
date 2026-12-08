@@ -730,26 +730,26 @@
  ],
  "team_stats": {
   "home": {
-   "possession_pct": 41,
+   "possession_pct": 42,
    "shots_on_target": 7,
    "shots_total": 9,
    "shot_accuracy_pct": 78,
-   "passes_completed": 338,
-   "passes_failed": 61,
+   "passes_completed": 339,
+   "passes_failed": 62,
    "corners": 0,
    "tackles_won": 10,
    "offsides": 0,
-   "fouls": 13,
+   "fouls": 14,
    "yellow_cards": 4,
    "red_cards": 0
   },
   "away": {
-   "possession_pct": 59,
+   "possession_pct": 58,
    "shots_on_target": 8,
    "shots_total": 18,
    "shot_accuracy_pct": 44,
-   "passes_completed": 483,
-   "passes_failed": 91,
+   "passes_completed": 462,
+   "passes_failed": 90,
    "corners": 8,
    "tackles_won": 13,
    "offsides": 1,
@@ -759,5 +759,5 @@
   }
  },
  "match_id": "PSS_SLEMAN-vs-PERSITA",
- "scraped_at": "2026-12-07T05:42:18+07:00"
+ "scraped_at": "2026-12-08T11:52:40+07:00"
 }
