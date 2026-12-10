@@ -661,11 +661,11 @@
  ],
  "team_stats": {
   "home": {
-   "possession_pct": 38,
+   "possession_pct": 37,
    "shots_on_target": 6,
    "shots_total": 13,
    "shot_accuracy_pct": 46,
-   "passes_completed": 263,
+   "passes_completed": 262,
    "passes_failed": 67,
    "corners": 6,
    "tackles_won": 11,
@@ -675,20 +675,20 @@
    "red_cards": 0
   },
   "away": {
-   "possession_pct": 62,
+   "possession_pct": 63,
    "shots_on_target": 3,
    "shots_total": 20,
    "shot_accuracy_pct": 15,
-   "passes_completed": 437,
+   "passes_completed": 439,
    "passes_failed": 72,
    "corners": 5,
    "tackles_won": 17,
-   "offsides": 1,
+   "offsides": 2,
    "fouls": 14,
    "yellow_cards": 1,
    "red_cards": 0
   }
  },
  "match_id": "MADURA_UNITED_FC-vs-BALI_UNITED_FC",
- "scraped_at": "2026-12-09T08:44:27+07:00"
+ "scraped_at": "2026-12-10T13:09:45+07:00"
 }

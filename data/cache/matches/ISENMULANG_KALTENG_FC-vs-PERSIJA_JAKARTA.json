@@ -69,8 +69,8 @@
   {
    "side": "away",
    "player": "IVAN MAMUT",
-   "minute": "92",
-   "minute_num": 92,
+   "minute": "91",
+   "minute_num": 91,
    "card": "yellow",
    "source": "timeline",
    "team": "PERSIJA JAKARTA"
@@ -718,5 +718,5 @@
   }
  },
  "match_id": "ISENMULANG_KALTENG_FC-vs-PERSIJA_JAKARTA",
- "scraped_at": "2026-12-09T08:44:28+07:00"
+ "scraped_at": "2026-12-10T13:09:45+07:00"
 }
