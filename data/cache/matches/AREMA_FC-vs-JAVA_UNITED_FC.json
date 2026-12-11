@@ -75,7 +75,7 @@
   }
  ],
  "cards_source": "timeline",
- "cards_consistent": true,
+ "cards_consistent": false,
  "appearances": [
   {
    "player": "MUHAMMAD ADI SATRYO",
@@ -702,10 +702,10 @@
    "tackles_won": 14,
    "offsides": 0,
    "fouls": 9,
-   "yellow_cards": 2,
+   "yellow_cards": 1,
    "red_cards": 0
   }
  },
  "match_id": "AREMA_FC-vs-JAVA_UNITED_FC",
- "scraped_at": "2026-12-10T13:09:46+07:00"
+ "scraped_at": "2026-12-11T14:58:47+07:00"
 }
