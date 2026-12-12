@@ -1,8 +1,8 @@
 {
  "home_team": "PSM MAKASSAR",
  "away_team": "PERSIK KEDIRI",
- "home_score": 0,
- "away_score": 0,
+ "home_score": 2,
+ "away_score": 1,
  "status": "FT",
  "match_date": "2026-12-08",
  "kickoff_wib": "15:30",
@@ -15,6 +15,8 @@
   "referee": "BANGKIT SANJAYA",
   "assistant_referee_1": "RUSLAN WALY",
   "assistant_referee_2": "UMAR",
+  "var": "SANCE LAWITA",
+  "avar": "SHOLIDIN USMAN",
   "fourth_official": "NENDI ROHAENDY"
  },
  "goals": [
@@ -680,5 +682,5 @@
   }
  },
  "match_id": "PSM_MAKASSAR-vs-PERSIK_KEDIRI",
- "scraped_at": "2026-12-11T14:58:42+07:00"
+ "scraped_at": "2026-12-12T15:05:16+07:00"
 }

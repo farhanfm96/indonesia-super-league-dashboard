@@ -519,11 +519,11 @@
    "is_starter": true,
    "is_captain": false,
    "sub_on_min": null,
-   "sub_off_min": 90,
+   "sub_off_min": 45,
    "team": "PERSITA",
    "side": "away",
    "position": "DM",
-   "minutes_played": 90
+   "minutes_played": 45
   },
   {
    "player": "ALEXANDRE FRANCOIS RAMALINGOM",
@@ -674,12 +674,12 @@
    "position_group": "SUB",
    "is_starter": false,
    "is_captain": false,
-   "sub_on_min": null,
+   "sub_on_min": 45,
    "sub_off_min": null,
    "team": "PERSITA",
    "side": "away",
    "position": null,
-   "minutes_played": 0
+   "minutes_played": 45
   },
   {
    "player": "A. NUR HARDIANTO",
@@ -724,15 +724,15 @@
  "team_stats": {
   "home": {
    "possession_pct": 67,
-   "shots_on_target": 0,
-   "shots_total": 9,
-   "shot_accuracy_pct": 0,
+   "shots_on_target": 1,
+   "shots_total": 10,
+   "shot_accuracy_pct": 10,
    "passes_completed": 533,
    "passes_failed": 76,
    "corners": 2,
    "tackles_won": 15,
    "offsides": 1,
-   "fouls": 15,
+   "fouls": 16,
    "yellow_cards": 4,
    "red_cards": 0
   },
@@ -744,13 +744,13 @@
    "passes_completed": 260,
    "passes_failed": 63,
    "corners": 0,
-   "tackles_won": 13,
-   "offsides": 3,
+   "tackles_won": 14,
+   "offsides": 4,
    "fouls": 7,
    "yellow_cards": 3,
    "red_cards": 1
   }
  },
  "match_id": "PERSIJAP_JEPARA-vs-PERSITA",
- "scraped_at": "2026-12-11T14:58:53+07:00"
+ "scraped_at": "2026-12-12T15:05:23+07:00"
 }
