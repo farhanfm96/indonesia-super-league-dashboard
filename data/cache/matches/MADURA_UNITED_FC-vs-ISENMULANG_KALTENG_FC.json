@@ -588,7 +588,7 @@
    "corners": 5,
    "tackles_won": 10,
    "offsides": 1,
-   "fouls": 9,
+   "fouls": 10,
    "yellow_cards": 0,
    "red_cards": 0
   },
@@ -608,5 +608,5 @@
   }
  },
  "match_id": "MADURA_UNITED_FC-vs-ISENMULANG_KALTENG_FC",
- "scraped_at": "2026-12-13T13:18:10+07:00"
+ "scraped_at": "2026-12-14T13:11:30+07:00"
 }

@@ -657,15 +657,15 @@
  "team_stats": {
   "home": {
    "possession_pct": 50,
-   "shots_on_target": 8,
-   "shots_total": 20,
-   "shot_accuracy_pct": 40,
+   "shots_on_target": 7,
+   "shots_total": 19,
+   "shot_accuracy_pct": 37,
    "passes_completed": 311,
    "passes_failed": 70,
    "corners": 5,
    "tackles_won": 23,
    "offsides": 1,
-   "fouls": 13,
+   "fouls": 14,
    "yellow_cards": 2,
    "red_cards": 0
   },
@@ -685,5 +685,5 @@
   }
  },
  "match_id": "PERSIJA_JAKARTA-vs-BALI_UNITED_FC",
- "scraped_at": "2026-12-13T13:18:11+07:00"
+ "scraped_at": "2026-12-14T13:11:31+07:00"
 }
