@@ -681,9 +681,9 @@
  "team_stats": {
   "home": {
    "possession_pct": 67,
-   "shots_on_target": 7,
-   "shots_total": 29,
-   "shot_accuracy_pct": 24,
+   "shots_on_target": 8,
+   "shots_total": 30,
+   "shot_accuracy_pct": 27,
    "passes_completed": 417,
    "passes_failed": 71,
    "corners": 9,
@@ -709,5 +709,5 @@
   }
  },
  "match_id": "BORNEO_FC_SAMARINDA-vs-PERSEBAYA_SURABAYA",
- "scraped_at": "2026-12-14T13:11:33+07:00"
+ "scraped_at": "2026-12-15T19:31:16+07:00"
 }
