@@ -56,15 +56,6 @@
    "team": "PSM MAKASSAR"
   },
   {
-   "side": "away",
-   "player": "KRISNA BAYU OTTO KARTIKA",
-   "minute": "43",
-   "minute_num": 43,
-   "card": "yellow",
-   "source": "timeline",
-   "team": "PERSIK KEDIRI"
-  },
-  {
    "side": "home",
    "player": "ALOISIO SOARES NETO",
    "minute": "43",
@@ -72,6 +63,15 @@
    "card": "yellow",
    "source": "timeline",
    "team": "PSM MAKASSAR"
+  },
+  {
+   "side": "away",
+   "player": "KRISNA BAYU OTTO KARTIKA",
+   "minute": "43",
+   "minute_num": 43,
+   "card": "yellow",
+   "source": "timeline",
+   "team": "PERSIK KEDIRI"
   },
   {
    "side": "home",
@@ -682,5 +682,5 @@
   }
  },
  "match_id": "PSM_MAKASSAR-vs-PERSIK_KEDIRI",
- "scraped_at": "2026-12-17T05:57:31+07:00"
+ "scraped_at": "2026-12-18T03:23:34+07:00"
 }
