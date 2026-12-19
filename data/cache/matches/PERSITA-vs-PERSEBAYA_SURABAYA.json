@@ -31,44 +31,35 @@
  ],
  "cards": [
   {
-   "side": "home",
    "player": "A. NUR HARDIANTO",
    "minute": "16",
    "minute_num": 16,
    "card": "yellow",
-   "source": "timeline",
-   "team": "PERSITA"
+   "source": "header",
+   "team": "PERSITA",
+   "side": "home"
   },
   {
-   "side": "home",
    "player": "MARIO JARDEL",
    "minute": "62",
    "minute_num": 62,
    "card": "yellow",
-   "source": "timeline",
-   "team": "PERSITA"
+   "source": "header",
+   "team": "PERSITA",
+   "side": "home"
   },
   {
-   "side": "away",
-   "player": "KOKO ARI ARAYA",
-   "minute": "65",
-   "minute_num": 65,
-   "card": "yellow",
-   "source": "timeline",
-   "team": "PERSEBAYA SURABAYA"
-  },
-  {
-   "side": "away",
    "player": "KOKO ARI ARAYA",
    "minute": "67",
    "minute_num": 67,
    "card": "red",
-   "source": "timeline",
-   "team": "PERSEBAYA SURABAYA"
+   "source": "header",
+   "team": "PERSEBAYA SURABAYA",
+   "side": "away"
   }
  ],
- "cards_source": "timeline",
- "cards_consistent": false,
+ "cards_source": "header",
+ "cards_consistent": true,
  "appearances": [
   {
    "player": "IGOR CARREIRA RODRIGUES",
@@ -700,5 +691,5 @@
   }
  },
  "match_id": "PERSITA-vs-PERSEBAYA_SURABAYA",
- "scraped_at": "2026-12-19T03:24:06+07:00"
+ "scraped_at": "2026-12-20T02:37:16+07:00"
 }

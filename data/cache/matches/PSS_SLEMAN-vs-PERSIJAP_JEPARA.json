@@ -47,52 +47,43 @@
  ],
  "cards": [
   {
-   "side": "away",
-   "player": "RAHMAT HIDAYAT",
-   "minute": "39",
-   "minute_num": 39,
-   "card": "yellow",
-   "source": "timeline",
-   "team": "PERSIJAP JEPARA"
-  },
-  {
-   "side": "away",
-   "player": "ABRIZAL UMANAILO",
-   "minute": "39",
-   "minute_num": 39,
-   "card": "yellow",
-   "source": "timeline",
-   "team": "PERSIJAP JEPARA"
-  },
-  {
-   "side": "home",
-   "player": "KEVIN GOMES DE OLIVERA",
-   "minute": "40",
-   "minute_num": 40,
-   "card": "yellow",
-   "source": "timeline",
-   "team": "PSS SLEMAN"
-  },
-  {
-   "side": "home",
    "player": "CLEBERSON MARTINS DE SOUZA",
    "minute": "69",
    "minute_num": 69,
    "card": "yellow",
-   "source": "timeline",
-   "team": "PSS SLEMAN"
+   "source": "header",
+   "team": "PSS SLEMAN",
+   "side": "home"
   },
   {
-   "side": "home",
+   "player": "KEVIN GOMES DE OLIVERA",
+   "minute": "40",
+   "minute_num": 40,
+   "card": "yellow",
+   "source": "header",
+   "team": "PSS SLEMAN",
+   "side": "home"
+  },
+  {
    "player": "MUHAMMAD DIMAS DRAJAD",
    "minute": "90",
    "minute_num": 90,
    "card": "yellow",
-   "source": "timeline",
-   "team": "PSS SLEMAN"
+   "source": "header",
+   "team": "PSS SLEMAN",
+   "side": "home"
+  },
+  {
+   "player": "ABRIZAL UMANAILO",
+   "minute": "39",
+   "minute_num": 39,
+   "card": "yellow",
+   "source": "header",
+   "team": "PERSIJAP JEPARA",
+   "side": "away"
   }
  ],
- "cards_source": "timeline",
+ "cards_source": "header",
  "cards_consistent": true,
  "appearances": [
   {
@@ -707,10 +698,10 @@
    "tackles_won": 17,
    "offsides": 2,
    "fouls": 11,
-   "yellow_cards": 2,
+   "yellow_cards": 1,
    "red_cards": 0
   }
  },
  "match_id": "PSS_SLEMAN-vs-PERSIJAP_JEPARA",
- "scraped_at": "2026-12-19T03:24:05+07:00"
+ "scraped_at": "2026-12-20T02:37:15+07:00"
 }
