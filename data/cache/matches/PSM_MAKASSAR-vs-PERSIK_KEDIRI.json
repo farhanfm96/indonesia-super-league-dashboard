@@ -47,62 +47,53 @@
  ],
  "cards": [
   {
-   "side": "home",
-   "player": "AKBAR TANJUNG",
-   "minute": "33",
-   "minute_num": 33,
-   "card": "yellow",
-   "source": "timeline",
-   "team": "PSM MAKASSAR"
-  },
-  {
-   "side": "away",
-   "player": "KRISNA BAYU OTTO KARTIKA",
-   "minute": "43",
-   "minute_num": 43,
-   "card": "yellow",
-   "source": "timeline",
-   "team": "PERSIK KEDIRI"
-  },
-  {
-   "side": "home",
-   "player": "ALOISIO SOARES NETO",
-   "minute": "43",
-   "minute_num": 43,
-   "card": "yellow",
-   "source": "timeline",
-   "team": "PSM MAKASSAR"
-  },
-  {
-   "side": "home",
-   "player": "NENAD LALIC",
-   "minute": "44",
-   "minute_num": 44,
-   "card": "yellow",
-   "source": "timeline",
-   "team": "PSM MAKASSAR"
-  },
-  {
-   "side": "away",
-   "player": "ERNESTO GOMEZ MUÑOZ",
-   "minute": "45",
-   "minute_num": 45,
-   "card": "yellow",
-   "source": "timeline",
-   "team": "PERSIK KEDIRI"
-  },
-  {
-   "side": "home",
    "player": "ABDUL RAHMAN",
    "minute": "79",
    "minute_num": 79,
    "card": "yellow",
-   "source": "timeline",
-   "team": "PSM MAKASSAR"
+   "source": "header",
+   "team": "PSM MAKASSAR",
+   "side": "home"
+  },
+  {
+   "player": "AKBAR TANJUNG",
+   "minute": "33",
+   "minute_num": 33,
+   "card": "yellow",
+   "source": "header",
+   "team": "PSM MAKASSAR",
+   "side": "home"
+  },
+  {
+   "player": "ALOISIO SOARES NETO",
+   "minute": "43",
+   "minute_num": 43,
+   "card": "yellow",
+   "source": "header",
+   "team": "PSM MAKASSAR",
+   "side": "home"
+  },
+  {
+   "player": "ERNESTO GOMEZ MUÑOZ",
+   "minute": "45",
+   "minute_num": 45,
+   "card": "yellow",
+   "source": "header",
+   "team": "PERSIK KEDIRI",
+   "side": "away"
+  },
+  {
+   "player": "KRISNA BAYU OTTO KARTIKA",
+   "minute": "43",
+   "minute_num": 43,
+   "card": "yellow",
+   "source": "header",
+   "team": "PERSIK KEDIRI",
+   "side": "away"
   }
  ],
- "cards_source": "timeline",
- "cards_consistent": false,
+ "cards_source": "header",
+ "cards_consistent": true,
  "appearances": [
   {
    "player": "MUH. ARDIANSYAH",
@@ -682,5 +673,5 @@
   }
  },
  "match_id": "PSM_MAKASSAR-vs-PERSIK_KEDIRI",
- "scraped_at": "2026-12-20T02:37:08+07:00"
+ "scraped_at": "2026-12-21T02:52:29+07:00"
 }

@@ -47,25 +47,25 @@
  ],
  "cards": [
   {
-   "side": "away",
-   "player": "ABDILLAH SHAFA ANDHIKA",
-   "minute": "76",
-   "minute_num": 76,
-   "card": "yellow",
-   "source": "timeline",
-   "team": "ISENMULANG KALTENG FC"
-  },
-  {
-   "side": "home",
    "player": "ALTALARIQ ERFA AQSAL BALLAH",
    "minute": "84",
    "minute_num": 84,
    "card": "yellow",
-   "source": "timeline",
-   "team": "DEWA UNITED BANTEN FC"
+   "source": "header",
+   "team": "DEWA UNITED BANTEN FC",
+   "side": "home"
+  },
+  {
+   "player": "ABDILLAH SHAFA ANDHIKA",
+   "minute": "76",
+   "minute_num": 76,
+   "card": "yellow",
+   "source": "header",
+   "team": "ISENMULANG KALTENG FC",
+   "side": "away"
   }
  ],
- "cards_source": "timeline",
+ "cards_source": "header",
  "cards_consistent": true,
  "appearances": [
   {
@@ -633,5 +633,5 @@
   }
  },
  "match_id": "DEWA_UNITED_BANTEN_FC-vs-ISENMULANG_KALTENG_FC",
- "scraped_at": "2026-12-20T02:37:13+07:00"
+ "scraped_at": "2026-12-21T02:52:41+07:00"
 }
