@@ -95,61 +95,61 @@
  ],
  "cards": [
   {
-   "side": "away",
-   "player": "TEJA PAKU ALAM",
-   "minute": "21",
-   "minute_num": 21,
-   "card": "yellow",
-   "source": "timeline",
-   "team": "PERSIB BANDUNG"
-  },
-  {
-   "side": "away",
-   "player": "JULIO CESAR DE FREITAS FILHO",
-   "minute": "29",
-   "minute_num": 29,
-   "card": "yellow",
-   "source": "timeline",
-   "team": "PERSIB BANDUNG"
-  },
-  {
-   "side": "away",
-   "player": "PATRICIO MARTIN MATRICARDI",
-   "minute": "31",
-   "minute_num": 31,
-   "card": "yellow",
-   "source": "timeline",
-   "team": "PERSIB BANDUNG"
-  },
-  {
-   "side": "away",
-   "player": "SANDY HENNY WALSH",
-   "minute": "38",
-   "minute_num": 38,
-   "card": "yellow",
-   "source": "timeline",
-   "team": "PERSIB BANDUNG"
-  },
-  {
-   "side": "home",
    "player": "SALIM AKBAR TUHAREA",
    "minute": "80",
    "minute_num": 80,
    "card": "yellow",
-   "source": "timeline",
-   "team": "AREMA FC"
+   "source": "header",
+   "team": "AREMA FC",
+   "side": "home"
   },
   {
-   "side": "away",
    "player": "BALŠA SEKULIC",
    "minute": "86",
    "minute_num": 86,
    "card": "yellow",
-   "source": "timeline",
-   "team": "PERSIB BANDUNG"
+   "source": "header",
+   "team": "PERSIB BANDUNG",
+   "side": "away"
+  },
+  {
+   "player": "JULIO CESAR DE FREITAS FILHO",
+   "minute": "29",
+   "minute_num": 29,
+   "card": "yellow",
+   "source": "header",
+   "team": "PERSIB BANDUNG",
+   "side": "away"
+  },
+  {
+   "player": "PATRICIO MARTIN MATRICARDI",
+   "minute": "31",
+   "minute_num": 31,
+   "card": "yellow",
+   "source": "header",
+   "team": "PERSIB BANDUNG",
+   "side": "away"
+  },
+  {
+   "player": "SANDY HENNY WALSH",
+   "minute": "38",
+   "minute_num": 38,
+   "card": "yellow",
+   "source": "header",
+   "team": "PERSIB BANDUNG",
+   "side": "away"
+  },
+  {
+   "player": "TEJA PAKU ALAM",
+   "minute": "21",
+   "minute_num": 21,
+   "card": "yellow",
+   "source": "header",
+   "team": "PERSIB BANDUNG",
+   "side": "away"
   }
  ],
- "cards_source": "timeline",
+ "cards_source": "header",
  "cards_consistent": true,
  "appearances": [
   {
@@ -757,7 +757,7 @@
    "shots_on_target": 5,
    "shots_total": 11,
    "shot_accuracy_pct": 45,
-   "passes_completed": 317,
+   "passes_completed": 318,
    "passes_failed": 73,
    "corners": 1,
    "tackles_won": 11,
@@ -769,10 +769,10 @@
   "away": {
    "possession_pct": 59,
    "shots_on_target": 9,
-   "shots_total": 22,
-   "shot_accuracy_pct": 41,
+   "shots_total": 21,
+   "shot_accuracy_pct": 43,
    "passes_completed": 463,
-   "passes_failed": 62,
+   "passes_failed": 64,
    "corners": 7,
    "tackles_won": 14,
    "offsides": 1,
@@ -782,5 +782,5 @@
   }
  },
  "match_id": "AREMA_FC-vs-PERSIB_BANDUNG",
- "scraped_at": "2026-12-21T02:52:56+07:00"
+ "scraped_at": "2026-12-22T05:53:36+07:00"
 }
