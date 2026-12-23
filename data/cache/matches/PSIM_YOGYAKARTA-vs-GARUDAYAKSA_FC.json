@@ -671,8 +671,8 @@
   "home": {
    "possession_pct": 51,
    "shots_on_target": 6,
-   "shots_total": 12,
-   "shot_accuracy_pct": 50,
+   "shots_total": 13,
+   "shot_accuracy_pct": 46,
    "passes_completed": 394,
    "passes_failed": 73,
    "corners": 6,
@@ -698,5 +698,5 @@
   }
  },
  "match_id": "PSIM_YOGYAKARTA-vs-GARUDAYAKSA_FC",
- "scraped_at": "2026-12-23T04:16:37+07:00"
+ "scraped_at": "2026-12-24T04:08:54+07:00"
 }
