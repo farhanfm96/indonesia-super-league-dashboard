@@ -1,7 +1,14 @@
 match_id,matchweek,match_date,check,detail
-BORNEO_FC_SAMARINDA-vs-BALI_UNITED_FC,3,2026-09-20,cards_vs_team_stats,sumber=timeline
-PERSEBAYA_SURABAYA-vs-MADURA_UNITED_FC,7,2026-10-26,cards_vs_team_stats,sumber=timeline
-BALI_UNITED_FC-vs-PERSIK_KEDIRI,9,2026-11-08,cards_vs_team_stats,sumber=timeline
-PERSIB_BANDUNG-vs-BALI_UNITED_FC,10,2026-11-22,cards_vs_team_stats,sumber=timeline
-PERSIB_BANDUNG-vs-BHAYANGKARA_LAMPUNG_FC,16,2026-12-23,cards_vs_team_stats,sumber=header
-BORNEO_FC_SAMARINDA-vs-AREMA_FC,16,2026-12-24,cards_vs_team_stats,sumber=header
+BORNEO_FC_SAMARINDA-vs-BALI_UNITED_FC,3.0,2026-09-20,cards_vs_team_stats,sumber=timeline
+PERSEBAYA_SURABAYA-vs-MADURA_UNITED_FC,7.0,2026-10-26,cards_vs_team_stats,sumber=timeline
+BALI_UNITED_FC-vs-PERSIK_KEDIRI,9.0,2026-11-08,cards_vs_team_stats,sumber=timeline
+PERSIB_BANDUNG-vs-BALI_UNITED_FC,10.0,2026-11-22,cards_vs_team_stats,sumber=timeline
+PERSIB_BANDUNG-vs-BHAYANGKARA_LAMPUNG_FC,16.0,2026-12-23,cards_vs_team_stats,sumber=header
+BORNEO_FC_SAMARINDA-vs-AREMA_FC,16.0,2026-12-24,cards_vs_team_stats,sumber=header
+JAVA_UNITED_FC-vs-DEWA_UNITED_BANTEN_FC,17.0,2026-12-26,cards_vs_team_stats,sumber=header
+BALI_UNITED_FC-vs-PERSEBAYA_SURABAYA,17.0,2026-12-26,cards_vs_team_stats,sumber=header
+PERSIJAP_JEPARA-vs-PSM_MAKASSAR,17.0,2026-12-26,cards_vs_team_stats,sumber=header
+PSS_SLEMAN-vs-PERSIJA_JAKARTA,17.0,2026-12-26,cards_vs_team_stats,sumber=header
+GARUDAYAKSA_FC-vs-ISENMULANG_KALTENG_FC,17.0,2026-12-26,cards_vs_team_stats,sumber=header
+,,,player_goals_vs_official,DENILSON PEREIRA JUNIOR (DEWA UNITED BANTEN FC): 13 dari data laga vs 10 resmi
+,,,player_goals_vs_official,TAISEI MARUKAWA (DEWA UNITED BANTEN FC): 6 dari data laga vs 5 resmi
